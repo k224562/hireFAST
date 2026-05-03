@@ -90,14 +90,3 @@ University: FAST NUCES Karachi
 
 
 --------------------------------------------------
-
-FUTURE ENHANCEMENTS
-
-- AI-based resume screening
-- Job recommendation system
-- Admin dashboard
-- Email notifications
-- Resume upload & parsing
-- Improved UI/UX
-
---------------------------------------------------
